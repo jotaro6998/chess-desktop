@@ -1,0 +1,7 @@
+/target/
+/gen/
+/.cargo-cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
