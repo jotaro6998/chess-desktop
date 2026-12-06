@@ -103,7 +103,7 @@ cargo check --locked
 Вручную проверяются: загрузка сайта, изменение размера окна, вход по паролю, игра и задачи, сохранение сессии после перезапуска, выход из аккаунта.
 
 Текущее состояние:Запуск приложения и работа на Windows, Linux и macOS пока не проверены.
-update: Works on Windows and Fedora Linux
+update: Works on Windows and Fedora Linux. I haven't tested account logins.
 ## Просьба
 Пожалуйста сообщайте мне о багах || Please let me know about any bugs.
 ## Лицензия
